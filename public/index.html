@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✨ יוצר דפי צביעה | בינה מלאכותית</title>
+    <meta name="description"
+        content="צור דפי צביעה יפהפיים להדפסה בעזרת בינה מלאכותית. הכנס נושא כלשהו וקבל דף צביעה מוכן להדפסה!">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <main class="container">
+        <header class="header">
+            <a href="/" class="logo-link">
+                <div class="logo">
+                    <span class="logo-icon">🎨</span>
+                    <h1>יוצר דפי צביעה</h1>
+                </div>
+            </a>
+            <p class="tagline">צור דפי צביעה קסומים בעזרת בינה מלאכותית ✨</p>
+        </header>
+
+        <section class="generator-card">
+            <div class="input-section">
+                <label for="subject-input" class="input-label">
+                    מה תרצו לצבוע?
+                </label>
+                <div class="input-wrapper">
+                    <input type="text" id="subject-input" class="subject-input"
+                        placeholder="למשל: פיקאצ'ו, חד קרן קסום, דרקון חמוד..." autocomplete="off">
+                    <button type="button" id="generate-btn" class="generate-btn">
+                        <span class="btn-text">צור</span>
+                        <span class="btn-icon">✨</span>
+                    </button>
+                </div>
+                <div class="suggestions">
+                    <span class="suggestions-label">נסו:</span>
+                    <div id="suggestion-chips" class="suggestion-chips"></div>
+                </div>
+                <div id="recent-section" class="recent-section hidden">
+                    <span class="suggestions-label">נוצרו:</span>
+                    <div id="recent-chips" class="recent-chips"></div>
+                </div>
+            </div>
+
+            <div id="loading-section" class="loading-section hidden">
+                <div class="loading-spinner">
+                    <div class="spinner-ring"></div>
+                    <div class="spinner-ring"></div>
+                    <div class="spinner-ring"></div>
+                </div>
+                <p class="loading-text">יוצר את דף הצביעה שלך...</p>
+                <p class="loading-subtext">זה עשוי לקחת מספר שניות ✨</p>
+            </div>
+
+            <div id="result-section" class="result-section hidden">
+                <div class="result-header">
+                    <h2 id="result-title" class="result-title">דף הצביעה שלך</h2>
+                    <div class="result-actions">
+                        <button type="button" id="regenerate-btn" class="action-btn regenerate-btn">
+                            <span class="action-icon">🔄</span>
+                            <span>צור עוד אחד</span>
+                        </button>
+                        <button type="button" id="print-btn" class="action-btn print-btn">
+                            <span class="action-icon">🖨️</span>
+                            <span>הדפס</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="image-container">
+                    <img id="coloring-image" class="coloring-image" alt="דף צביעה שנוצר">
+                </div>
+            </div>
+
+            <div id="error-section" class="error-section hidden">
+                <div class="error-icon">😔</div>
+                <p id="error-message" class="error-message">משהו השתבש</p>
+                <button type="button" id="retry-btn" class="action-btn retry-btn">
+                    <span class="action-icon">🔄</span>
+                    <span>נסה שוב</span>
+                </button>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>מופעל על ידי Google Gemini • נוצר באהבה ❤️</p>
+        </footer>
+    </main>
+
+    <!-- Print-only container -->
+    <div id="print-container" class="print-container">
+        <img id="print-image" class="print-image" alt="דף צביעה להדפסה">
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

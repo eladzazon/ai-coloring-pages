@@ -1,0 +1,12 @@
+services:
+  coloring-generator:
+    build: .
+    container_name: coloring-page-generator
+    ports:
+      - "3000:3000"
+    environment:
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - NODE_ENV=production
+    volumes:
+      - ./generated:/app/generated
+    restart: unless-stopped
