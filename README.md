@@ -15,7 +15,10 @@ Generate beautiful coloring pages for kids using Google Gemini AI. Simply enter 
 
 ## 📸 Screenshot
 
-<!-- Add your screenshot here -->
+<img width="1264" height="892" alt="image" src="https://github.com/user-attachments/assets/0f27c6ce-b2ef-4806-87e9-f96476168fa9" />
+
+<img width="1009" height="906" alt="image" src="https://github.com/user-attachments/assets/23cb3e19-ce6f-4b25-87e5-b0c5a05d9ffa" />
+
 
 ## ⚠️ Important: API Key Requirements
 
